@@ -8,7 +8,7 @@
       Dashboard Finder  
 
 
-* [About]()
+* [About](https://github.com/fnk0c/cangibrina/wiki/About)
 * [Install]()
 * [Features]()
 * [Exemples]()
